@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.1
+
+- Tylesser settings window: drag its bottom right corner to make it bigger, and each addon in its list shows its icon.
+
 ## 1.8.0
 
 - **Best in your bags**: `/sdelta best` (or the **Best in your bags** button in the options) lists in chat the items in your bags that beat what you wear by your upgrade score, one for each slot. Hover an item you wear on the character window and its tooltip names a better one in your bags, like "Better in your bags: [Ring] (Upgrade: +4.2%)".
