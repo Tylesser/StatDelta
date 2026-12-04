@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.3
+
+- Shared window code updated (no visible change in Stat Delta).
+
 ## 1.8.2
 
 - Tylesser settings window: each addon's row in the list shows only its icon (hover it for the name); sub-pages keep their names.
