@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.9.0
+
+- The Tylesser settings window works with a controller in gamepad mode: the cursor moves into it when it opens and B closes it.
+
 ## 1.8.4
 
 - Tylesser settings window: the addon list is narrower: each addon is a small square icon tile, three to a row; an addon with sub-pages (Buff Tracker's Party buffs and Dispels, ...) has a +/- in its tile's corner that shows or hides them.
