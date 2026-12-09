@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.10.0
+
+- Themes: pick one of eight looks (Runestone, Hearthwood, Classic, Slate, Dusk, Obsidian, Onyx, Bronze) with **Theme** at the top of the Tylesser settings window. One theme for every Tylesser addon, the same as Codex's when Codex is installed; it shows after a reload.
+
 ## 1.9.0
 
 - The Tylesser settings window works with a controller in gamepad mode: the cursor moves into it when it opens and B closes it.

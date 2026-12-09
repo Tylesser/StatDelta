@@ -3,7 +3,7 @@
 ## Notes: Shows what you gain or lose (Attack Power, Spell Damage, Health, Crit and more) if you equip an item instead of your current gear.
 ## Author: Tylesser
 ## Version: @project-version@
-## SavedVariables: StatDeltaDB
+## SavedVariables: StatDeltaDB, TylesserTheme
 ## SavedVariablesPerCharacter: StatDeltaCharDB
 ## IconTexture: Interface\AddOns\StatDelta\Media\Icon
 ## X-License: MIT
