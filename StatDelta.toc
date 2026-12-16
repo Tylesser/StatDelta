@@ -1,4 +1,4 @@
-## Interface: 16001, 11508, 11509, 20506, 38000, 50504, 120100, 120105
+## Interface: 16001, 11508, 11509, 20506, 38000, 38002, 50504, 120100, 120105, 120107
 ## Title: Tylesser - Stat Delta
 ## Notes: Shows what you gain or lose (Attack Power, Spell Damage, Health, Crit and more) if you equip an item instead of your current gear.
 ## Author: Tylesser
