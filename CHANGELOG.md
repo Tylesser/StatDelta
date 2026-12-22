@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.10.3
+
+- Shared window code updated (no visible change in Stat Delta).
+
 ## 1.10.2
 
 - Marked as up to date for retail 12.1.7 and Titan Classic 3.80.2.
