@@ -26,7 +26,7 @@ A World of Warcraft addon that shows **what you gain or lose** if you equip an i
 
 On other game versions (TBC, Wrath, Mists, Retail) the addon shows only the stats printed on the items, without the conversions.
 
-The addon reads the item tooltip text. On every client language it reads Strength, Agility, Stamina, Intellect, Spirit, Armor, Block, resistances and weapon damage, speed and DPS, using the game's own words for them (numbers written like 1,234, 1.234 or 1 234 all work). The "Equip:" effects (Spell Damage, Healing, Attack Power, Hit, Crit and the others) are read only on an **English** client; on other languages those lines are skipped.
+The addon reads the item tooltip text. On every client language it reads Strength, Agility, Stamina, Intellect, Spirit, Armor, Block, resistances and weapon damage, speed and DPS, using the game's own words for them (numbers written like 1,234, 1.234 or 1 234 all work). The "Equip:" effects (Spell Damage, Healing, Attack Power, Hit, Crit and the others) are read in **every language too**: English, German, French, Spanish, Russian, Brazilian Portuguese, Korean and Chinese. A bonus that only counts in some places or for a pet ("while in a swamp", "for your Imp") is left out on those other languages, and so is a sentence the addon doesn't know.
 
 ### How the score counts stats
 

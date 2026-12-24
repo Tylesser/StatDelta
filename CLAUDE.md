@@ -17,8 +17,14 @@ Shared conventions, release steps and the game client are in the workspace file 
   (`ITEM_MOD_STRENGTH`... `ARMOR_TEMPLATE`, `SHIELD_BLOCK_TEMPLATE`, `ITEM_RESIST_SINGLE`/`_ALL` with school names from
   `SPELL_SCHOOLn_CAP`/`DAMAGE_SCHOOLn`, `DPS_TEMPLATE`, `DAMAGE_TEMPLATE`, `WEAPON_SPEED`/`SPEED`; each optional,
   `%c`/`%d`/`%s`/`%.1f`/`%1$s` handled; numbers may use "." "," space or no-break space as separators, decimal
-  commas too; weapon speed tries `WEAPON_SPEED`, `SPEED` (word or format) and then English "Speed"), so they work on any client language. "Equip:" effects are
-  English patterns only (other languages skip them; never invent translations). Skips set bonuses, "Use:" and "Chance on
+  commas too; weapon speed tries `WEAPON_SPEED`, `SPEED` (word or format) and then English "Speed"), so they work on any client language. "Equip:" effects
+  (2026-12-24): first `SENTENCES`, the client's own `ITEM_MOD_*` strings (an item's own stats; nearly every bonus on
+  Forever; `_SHORT` names for "+28 Critical Strike"; an amount with "%" is the chance, else a rating; defense is
+  skill points on Forever, rating elsewhere), then `EquipTexts.lua` (worn spells' texts per language, **generated** by
+  `tools/data/equip_texts.py` from the game's data: never edit or translate by hand), then the English patterns
+  (`EQUIP`; a new one goes into the script's `RULES` too, then rebuild). Tests `sd_equip_test.lua` (also runs on
+  Codex's copy). Which form Forever's tooltip really uses (sentence or "+N name", rating or percent) is unchecked in
+  game; both are read. The score doesn't count ratings. Skips set bonuses, "Use:" and "Chance on
   hit:" (also the localized `ITEM_SPELL_TRIGGER_ONUSE`/`ONPROC`). The weapon DPS line is read before the "(" set-bonus
   skip (it was skipped before). `ns.IsItemUsable`: false if any tooltip line is red (armor type, weapon skill, class,
   level), cached until the level changes (`PLAYER_LEVEL_UP`, `UNIT_LEVEL` player) or a new skill is learned. `ns.WithConversions` adds the Classic Era conversions per class (Attack Power, Ranged

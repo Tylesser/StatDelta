@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.11.0
+
+- "Equip:" bonuses (Spell Damage, Healing, Attack Power, Hit, Crit, Mana per 5 sec and the others) now count on German, French, Spanish, Russian, Brazilian Portuguese, Korean and Chinese clients too, not only in English.
+- WoW Forever, Mists and Retail: bonuses written in the newer wording ("Increases your critical strike by 28", "Increases your armor by 50") count in every language, English included.
+- "Improves your chance to hit" and "to get a critical strike with all spells and attacks" count for both attacks and spells.
+
 ## 1.10.3
 
 - Shared window code updated (no visible change in Stat Delta).

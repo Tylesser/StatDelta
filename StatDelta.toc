@@ -14,6 +14,7 @@
 Tylesser.lua
 Locales.lua
 Core.lua
+EquipTexts.lua
 Stats.lua
 Score.lua
 Tooltip.lua
